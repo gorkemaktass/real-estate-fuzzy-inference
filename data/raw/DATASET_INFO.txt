@@ -1,0 +1,22 @@
+Official Dataset Information — UCI Real Estate Valuation Data Set
+==================================================================
+
+Dataset Name  : Real Estate Valuation Data Set (UCI Dataset ID: 477)
+Official Page : https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set
+Direct Zip URL: https://archive.ics.uci.edu/static/public/477/real+estate+valuation+data+set.zip
+DOI           : https://doi.org/10.24432/C5J30W
+Creator/Donor : Prof. I-Cheng Yeh, Tamkang University, Taiwan
+License       : Creative Commons Attribution 4.0 International (CC BY 4.0)
+Instances     : 414 residential real estate transactions (Sindian Dist., New Taipei City, Taiwan)
+Missing Values: None (0 missing values across all columns)
+
+Selected Variables for BIM466 Project Topic #14:
+  - Input 1 (X2): house age (years)
+  - Input 2 (X3): distance to the nearest MRT station (meters)
+  - Input 3 (X4): number of convenience stores in the living circle on foot (integer count)
+  - Target  (Y) : house price of unit area (10,000 New Taiwan Dollars / Ping; 1 Ping ≈ 3.3058 m²)
+
+Reference:
+  Yeh, I.-C., & Hsu, T.-K. (2018). Building real estate valuation models with comparative
+  approach through case-based reasoning. Applied Soft Computing, 65, 260–271.
+  https://doi.org/10.1016/j.asoc.2018.01.029

@@ -1,0 +1,1063 @@
+{
+  "environment": {
+    "python_version": "3.14.3",
+    "os": "Windows 11",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "numpy_version": "2.5.5",
+    "pandas_version": "3.1.2",
+    "matplotlib_version": "3.11.2"
+  },
+  "data_summary": {
+    "raw_info": {
+      "n_rows": 414,
+      "n_cols": 8,
+      "columns": [
+        "No",
+        "X1 transaction date",
+        "X2 house age",
+        "X3 distance to the nearest MRT station",
+        "X4 number of convenience stores",
+        "X5 latitude",
+        "X6 longitude",
+        "Y house price of unit area"
+      ],
+      "dtypes": {
+        "No": "int64",
+        "X1 transaction date": "float64",
+        "X2 house age": "float64",
+        "X3 distance to the nearest MRT station": "float64",
+        "X4 number of convenience stores": "int64",
+        "X5 latitude": "float64",
+        "X6 longitude": "float64",
+        "Y house price of unit area": "float64"
+      },
+      "missing_values": {
+        "No": 0,
+        "X1 transaction date": 0,
+        "X2 house age": 0,
+        "X3 distance to the nearest MRT station": 0,
+        "X4 number of convenience stores": 0,
+        "X5 latitude": 0,
+        "X6 longitude": 0,
+        "Y house price of unit area": 0
+      },
+      "duplicate_rows": 0
+    },
+    "desc_full": {
+      "HouseAge": {
+        "min": 0.0,
+        "q25": 9.025,
+        "median": 16.1,
+        "mean": 17.713,
+        "std": 11.392,
+        "q75": 28.15,
+        "max": 43.8
+      },
+      "DistanceToMRT": {
+        "min": 23.383,
+        "q25": 289.325,
+        "median": 492.231,
+        "mean": 1083.886,
+        "std": 1262.11,
+        "q75": 1454.279,
+        "max": 6488.021
+      },
+      "NumStores": {
+        "min": 0.0,
+        "q25": 1.0,
+        "median": 4.0,
+        "mean": 4.094,
+        "std": 2.946,
+        "q75": 6.0,
+        "max": 10.0
+      },
+      "HousePrice": {
+        "min": 7.6,
+        "q25": 27.7,
+        "median": 38.45,
+        "mean": 37.98,
+        "std": 13.606,
+        "q75": 46.6,
+        "max": 117.5
+      }
+    },
+    "desc_train": {
+      "HouseAge": {
+        "min": 0.0,
+        "p10": 3.8,
+        "q25": 8.95,
+        "median": 16.2,
+        "mean": 17.417,
+        "std": 11.025,
+        "q75": 26.275,
+        "p90": 33.5,
+        "max": 43.8
+      },
+      "DistanceToMRT": {
+        "min": 23.383,
+        "p10": 167.033,
+        "q25": 289.325,
+        "median": 492.231,
+        "mean": 1100.222,
+        "std": 1269.315,
+        "q75": 1455.798,
+        "p90": 2678.204,
+        "max": 6488.021
+      },
+      "NumStores": {
+        "min": 0.0,
+        "p10": 0.0,
+        "q25": 1.0,
+        "median": 4.0,
+        "mean": 4.028,
+        "std": 2.949,
+        "q75": 6.0,
+        "p90": 8.0,
+        "max": 10.0
+      },
+      "HousePrice": {
+        "min": 11.2,
+        "p10": 20.89,
+        "q25": 26.675,
+        "median": 39.2,
+        "mean": 38.0,
+        "std": 13.957,
+        "q75": 47.075,
+        "p90": 55.0,
+        "max": 117.5
+      }
+    },
+    "outliers": {
+      "HouseAge": {
+        "q1": 9.025,
+        "q3": 28.15,
+        "iqr": 19.125,
+        "lower_bound": -19.663,
+        "upper_bound": 56.837,
+        "n_outliers": 0,
+        "outlier_pct": 0.0
+      },
+      "DistanceToMRT": {
+        "q1": 289.325,
+        "q3": 1454.279,
+        "iqr": 1164.954,
+        "lower_bound": -1458.107,
+        "upper_bound": 3201.71,
+        "n_outliers": 37,
+        "outlier_pct": 8.94
+      },
+      "NumStores": {
+        "q1": 1.0,
+        "q3": 6.0,
+        "iqr": 5.0,
+        "lower_bound": -6.5,
+        "upper_bound": 13.5,
+        "n_outliers": 0,
+        "outlier_pct": 0.0
+      },
+      "HousePrice": {
+        "q1": 27.7,
+        "q3": 46.6,
+        "iqr": 18.9,
+        "lower_bound": -0.65,
+        "upper_bound": 74.95,
+        "n_outliers": 3,
+        "outlier_pct": 0.72
+      }
+    },
+    "correlations": {
+      "HouseAge": -0.2106,
+      "DistanceToMRT": -0.6736,
+      "NumStores": 0.571
+    },
+    "n_train": 290,
+    "n_test": 124,
+    "random_seed": 42
+  },
+  "input_mfs": {
+    "HouseAge": {
+      "universe": [
+        0.0,
+        43.8
+      ],
+      "quantiles": {
+        "min": 0.0,
+        "q25": 8.95,
+        "q50": 16.2,
+        "q75": 26.27,
+        "max": 43.8
+      },
+      "unit": "years",
+      "label": "House Age (years)",
+      "terms": {
+        "Low": {
+          "type": "trap",
+          "params": [
+            0.0,
+            0.0,
+            8.95,
+            16.2
+          ]
+        },
+        "Medium": {
+          "type": "tri",
+          "params": [
+            8.95,
+            16.2,
+            26.27
+          ]
+        },
+        "High": {
+          "type": "trap",
+          "params": [
+            16.2,
+            26.27,
+            43.8,
+            43.8
+          ]
+        }
+      }
+    },
+    "DistanceToMRT": {
+      "universe": [
+        23.38,
+        6488.02
+      ],
+      "quantiles": {
+        "min": 23.38,
+        "q25": 289.32,
+        "q50": 492.23,
+        "q75": 1455.8,
+        "max": 6488.02
+      },
+      "unit": "m",
+      "label": "Distance to Nearest MRT (m)",
+      "terms": {
+        "Low": {
+          "type": "trap",
+          "params": [
+            23.38,
+            23.38,
+            289.32,
+            492.23
+          ]
+        },
+        "Medium": {
+          "type": "tri",
+          "params": [
+            289.32,
+            492.23,
+            1455.8
+          ]
+        },
+        "High": {
+          "type": "trap",
+          "params": [
+            492.23,
+            1455.8,
+            6488.02,
+            6488.02
+          ]
+        }
+      }
+    },
+    "NumStores": {
+      "universe": [
+        0.0,
+        10.0
+      ],
+      "quantiles": {
+        "min": 0.0,
+        "q25": 1.0,
+        "q50": 4.0,
+        "q75": 6.0,
+        "max": 10.0
+      },
+      "unit": "stores",
+      "label": "Number of Convenience Stores",
+      "terms": {
+        "Low": {
+          "type": "trap",
+          "params": [
+            0.0,
+            0.0,
+            1.0,
+            4.0
+          ]
+        },
+        "Medium": {
+          "type": "tri",
+          "params": [
+            1.0,
+            4.0,
+            6.0
+          ]
+        },
+        "High": {
+          "type": "trap",
+          "params": [
+            4.0,
+            6.0,
+            10.0,
+            10.0
+          ]
+        }
+      }
+    }
+  },
+  "output_mfs": {
+    "universe": [
+      11.2,
+      68.35
+    ],
+    "percentiles": {
+      "min": 11.2,
+      "p10": 20.89,
+      "q25": 26.68,
+      "q50": 39.2,
+      "q75": 47.08,
+      "p90": 55.0,
+      "p99": 68.35
+    },
+    "unit": "10,000 NTD/Ping",
+    "label": "Unit-Area House Price (10k NTD/Ping)",
+    "terms": {
+      "Very Low": {
+        "type": "trap",
+        "params": [
+          11.2,
+          11.2,
+          20.89,
+          26.68
+        ],
+        "center": 20.89
+      },
+      "Low": {
+        "type": "tri",
+        "params": [
+          20.89,
+          26.68,
+          39.2
+        ],
+        "center": 26.68
+      },
+      "Medium": {
+        "type": "tri",
+        "params": [
+          26.68,
+          39.2,
+          47.08
+        ],
+        "center": 39.2
+      },
+      "High": {
+        "type": "tri",
+        "params": [
+          39.2,
+          47.08,
+          55.0
+        ],
+        "center": 47.08
+      },
+      "Very High": {
+        "type": "trap",
+        "params": [
+          47.08,
+          55.0,
+          68.35,
+          68.35
+        ],
+        "center": 55.0
+      }
+    }
+  },
+  "rules": [
+    {
+      "id": 1,
+      "age": "Low",
+      "mrt": "Low",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 9.61,
+      "train_active_count": 15,
+      "sugeno_c": 48.89,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 2,
+      "age": "Low",
+      "mrt": "Low",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 9.94,
+      "train_active_count": 26,
+      "sugeno_c": 50.12,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 3,
+      "age": "Low",
+      "mrt": "Low",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 38.83,
+      "train_active_count": 64,
+      "sugeno_c": 52.53,
+      "mamdani_output": "Very High"
+    },
+    {
+      "id": 4,
+      "age": "Low",
+      "mrt": "Medium",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 3.55,
+      "train_active_count": 18,
+      "sugeno_c": 36.87,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 5,
+      "age": "Low",
+      "mrt": "Medium",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 13.49,
+      "train_active_count": 40,
+      "sugeno_c": 46.18,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 6,
+      "age": "Low",
+      "mrt": "Medium",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 16.13,
+      "train_active_count": 45,
+      "sugeno_c": 47.03,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 7,
+      "age": "Low",
+      "mrt": "High",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 22.37,
+      "train_active_count": 47,
+      "sugeno_c": 29.13,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 8,
+      "age": "Low",
+      "mrt": "High",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 12.68,
+      "train_active_count": 37,
+      "sugeno_c": 29.81,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 9,
+      "age": "Low",
+      "mrt": "High",
+      "stores": "High",
+      "consequent_source": "empirical neighbor fallback (low support)",
+      "train_weight_sum": 0.46,
+      "train_active_count": 10,
+      "sugeno_c": 30.92,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 10,
+      "age": "Medium",
+      "mrt": "Low",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 5.83,
+      "train_active_count": 12,
+      "sugeno_c": 40.17,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 11,
+      "age": "Medium",
+      "mrt": "Low",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 8.3,
+      "train_active_count": 19,
+      "sugeno_c": 46.43,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 12,
+      "age": "Medium",
+      "mrt": "Low",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 19.5,
+      "train_active_count": 40,
+      "sugeno_c": 45.24,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 13,
+      "age": "Medium",
+      "mrt": "Medium",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 10.44,
+      "train_active_count": 30,
+      "sugeno_c": 32.85,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 14,
+      "age": "Medium",
+      "mrt": "Medium",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 14.23,
+      "train_active_count": 44,
+      "sugeno_c": 40.31,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 15,
+      "age": "Medium",
+      "mrt": "Medium",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 11.44,
+      "train_active_count": 38,
+      "sugeno_c": 40.2,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 16,
+      "age": "Medium",
+      "mrt": "High",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 31.89,
+      "train_active_count": 68,
+      "sugeno_c": 23.46,
+      "mamdani_output": "Very Low"
+    },
+    {
+      "id": 17,
+      "age": "Medium",
+      "mrt": "High",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 17.56,
+      "train_active_count": 50,
+      "sugeno_c": 29.02,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 18,
+      "age": "Medium",
+      "mrt": "High",
+      "stores": "High",
+      "consequent_source": "empirical neighbor fallback (low support)",
+      "train_weight_sum": 0.22,
+      "train_active_count": 8,
+      "sugeno_c": 30.13,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 19,
+      "age": "High",
+      "mrt": "Low",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 1.33,
+      "train_active_count": 4,
+      "sugeno_c": 42.89,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 20,
+      "age": "High",
+      "mrt": "Low",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 2.03,
+      "train_active_count": 12,
+      "sugeno_c": 35.05,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 21,
+      "age": "High",
+      "mrt": "Low",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 28.64,
+      "train_active_count": 54,
+      "sugeno_c": 44.29,
+      "mamdani_output": "High"
+    },
+    {
+      "id": 22,
+      "age": "High",
+      "mrt": "Medium",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 10.11,
+      "train_active_count": 32,
+      "sugeno_c": 32.33,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 23,
+      "age": "High",
+      "mrt": "Medium",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 11.59,
+      "train_active_count": 32,
+      "sugeno_c": 41.52,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 24,
+      "age": "High",
+      "mrt": "Medium",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 14.77,
+      "train_active_count": 37,
+      "sugeno_c": 38.63,
+      "mamdani_output": "Medium"
+    },
+    {
+      "id": 25,
+      "age": "High",
+      "mrt": "High",
+      "stores": "Low",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 26.07,
+      "train_active_count": 62,
+      "sugeno_c": 22.75,
+      "mamdani_output": "Very Low"
+    },
+    {
+      "id": 26,
+      "age": "High",
+      "mrt": "High",
+      "stores": "Medium",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 9.74,
+      "train_active_count": 40,
+      "sugeno_c": 29.6,
+      "mamdani_output": "Low"
+    },
+    {
+      "id": 27,
+      "age": "High",
+      "mrt": "High",
+      "stores": "High",
+      "consequent_source": "training weighted mean",
+      "train_weight_sum": 0.78,
+      "train_active_count": 7,
+      "sugeno_c": 29.09,
+      "mamdani_output": "Low"
+    }
+  ],
+  "sparse_rule_meta": {
+    "support_threshold": 0.5,
+    "empirical_med_to_high_stores_delta": 1.111,
+    "n_populated_pairs_for_delta": 7,
+    "sparse_rules": [
+      {
+        "rule_id": 9,
+        "antecedent": "(Low, High, High)",
+        "train_weight_sum": 0.46,
+        "train_active_count": 10,
+        "neighbor_rule_id": 8,
+        "neighbor_c": 29.81,
+        "empirical_delta": 1.111,
+        "fallback_c": 30.92
+      },
+      {
+        "rule_id": 18,
+        "antecedent": "(Medium, High, High)",
+        "train_weight_sum": 0.22,
+        "train_active_count": 8,
+        "neighbor_rule_id": 17,
+        "neighbor_c": 29.02,
+        "empirical_delta": 1.111,
+        "fallback_c": 30.13
+      }
+    ]
+  },
+  "metrics": {
+    "Mamdani": {
+      "MAE": 5.4026,
+      "RMSE": 7.6257,
+      "R2": 0.6424,
+      "MaxAbsError": 37.5006,
+      "MeanResidual": -0.325,
+      "StdResidual": 7.6188,
+      "total_test_ms": 1.8147,
+      "per_sample_ms": 0.01463,
+      "n_repeats": 100
+    },
+    "Sugeno": {
+      "MAE": 5.0912,
+      "RMSE": 7.5585,
+      "R2": 0.6487,
+      "MaxAbsError": 37.0424,
+      "MeanResidual": -0.5,
+      "StdResidual": 7.5419,
+      "total_test_ms": 0.163,
+      "per_sample_ms": 0.00131,
+      "n_repeats": 100
+    },
+    "speedup_factor": 11.1
+  },
+  "representative_10_samples": [
+    {
+      "RecordID": 118,
+      "HouseAge": 13.6,
+      "DistanceToMRT": 4197.349,
+      "NumStores": 0.0,
+      "HousePrice": 13.0,
+      "MamdaniPred": 22.25,
+      "MamdaniAbsErr": 9.25,
+      "SugenoPred": 25.49,
+      "SugenoAbsErr": 12.49
+    },
+    {
+      "RecordID": 329,
+      "HouseAge": 15.9,
+      "DistanceToMRT": 1497.713,
+      "NumStores": 3.0,
+      "HousePrice": 23.6,
+      "MamdaniPred": 25.27,
+      "MamdaniAbsErr": 1.67,
+      "SugenoPred": 27.34,
+      "SugenoAbsErr": 3.74
+    },
+    {
+      "RecordID": 241,
+      "HouseAge": 11.0,
+      "DistanceToMRT": 1712.632,
+      "NumStores": 2.0,
+      "HousePrice": 28.8,
+      "MamdaniPred": 25.71,
+      "MamdaniAbsErr": 3.09,
+      "SugenoPred": 28.23,
+      "SugenoAbsErr": 0.57
+    },
+    {
+      "RecordID": 123,
+      "HouseAge": 31.5,
+      "DistanceToMRT": 414.9476,
+      "NumStores": 4.0,
+      "HousePrice": 32.5,
+      "MamdaniPred": 37.49,
+      "MamdaniAbsErr": 4.99,
+      "SugenoPred": 39.06,
+      "SugenoAbsErr": 6.56
+    },
+    {
+      "RecordID": 176,
+      "HouseAge": 30.2,
+      "DistanceToMRT": 472.1745,
+      "NumStores": 3.0,
+      "HousePrice": 36.5,
+      "MamdaniPred": 35.07,
+      "MamdaniAbsErr": 1.43,
+      "SugenoPred": 38.54,
+      "SugenoAbsErr": 2.04
+    },
+    {
+      "RecordID": 112,
+      "HouseAge": 33.3,
+      "DistanceToMRT": 196.6172,
+      "NumStores": 7.0,
+      "HousePrice": 39.4,
+      "MamdaniPred": 47.09,
+      "MamdaniAbsErr": 7.69,
+      "SugenoPred": 44.29,
+      "SugenoAbsErr": 4.89
+    },
+    {
+      "RecordID": 2,
+      "HouseAge": 19.5,
+      "DistanceToMRT": 306.5947,
+      "NumStores": 9.0,
+      "HousePrice": 42.2,
+      "MamdaniPred": 45.32,
+      "MamdaniAbsErr": 3.12,
+      "SugenoPred": 44.13,
+      "SugenoAbsErr": 1.93
+    },
+    {
+      "RecordID": 124,
+      "HouseAge": 0.0,
+      "DistanceToMRT": 185.4296,
+      "NumStores": 0.0,
+      "HousePrice": 45.5,
+      "MamdaniPred": 47.09,
+      "MamdaniAbsErr": 1.59,
+      "SugenoPred": 48.89,
+      "SugenoAbsErr": 3.39
+    },
+    {
+      "RecordID": 22,
+      "HouseAge": 10.5,
+      "DistanceToMRT": 279.1726,
+      "NumStores": 7.0,
+      "HousePrice": 51.6,
+      "MamdaniPred": 57.6,
+      "MamdaniAbsErr": 6.0,
+      "SugenoPred": 50.97,
+      "SugenoAbsErr": 0.63
+    },
+    {
+      "RecordID": 17,
+      "HouseAge": 0.0,
+      "DistanceToMRT": 292.9978,
+      "NumStores": 6.0,
+      "HousePrice": 70.1,
+      "MamdaniPred": 59.4,
+      "MamdaniAbsErr": 10.7,
+      "SugenoPred": 52.43,
+      "SugenoAbsErr": 17.67
+    }
+  ],
+  "worked_example": {
+    "record_id": 143,
+    "HouseAge": 19.8,
+    "DistanceToMRT": 640.607,
+    "NumStores": 5,
+    "ActualPrice": 37.5,
+    "memberships": {
+      "HouseAge": {
+        "Low": 0.0,
+        "Medium": 0.6425024826216483,
+        "High": 0.35749751737835167
+      },
+      "DistanceToMRT": {
+        "Low": 0.0,
+        "Medium": 0.8460131593968264,
+        "High": 0.15398684060317355
+      },
+      "NumStores": {
+        "Low": 0.0,
+        "Medium": 0.5,
+        "High": 0.5
+      }
+    },
+    "mamdani_firing_rules": [
+      {
+        "rule_id": 14,
+        "age_term": "Medium",
+        "mrt_term": "Medium",
+        "stores_term": "Medium",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.5,
+        "mamdani_output": "Medium",
+        "sugeno_c": 40.31
+      },
+      {
+        "rule_id": 15,
+        "age_term": "Medium",
+        "mrt_term": "Medium",
+        "stores_term": "High",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.5,
+        "mamdani_output": "Medium",
+        "sugeno_c": 40.2
+      },
+      {
+        "rule_id": 17,
+        "age_term": "Medium",
+        "mrt_term": "High",
+        "stores_term": "Medium",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "mamdani_output": "Low",
+        "sugeno_c": 29.02
+      },
+      {
+        "rule_id": 18,
+        "age_term": "Medium",
+        "mrt_term": "High",
+        "stores_term": "High",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "mamdani_output": "Low",
+        "sugeno_c": 30.13
+      },
+      {
+        "rule_id": 23,
+        "age_term": "High",
+        "mrt_term": "Medium",
+        "stores_term": "Medium",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.3575,
+        "mamdani_output": "Medium",
+        "sugeno_c": 41.52
+      },
+      {
+        "rule_id": 24,
+        "age_term": "High",
+        "mrt_term": "Medium",
+        "stores_term": "High",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.3575,
+        "mamdani_output": "Medium",
+        "sugeno_c": 38.63
+      },
+      {
+        "rule_id": 26,
+        "age_term": "High",
+        "mrt_term": "High",
+        "stores_term": "Medium",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "mamdani_output": "Low",
+        "sugeno_c": 29.6
+      },
+      {
+        "rule_id": 27,
+        "age_term": "High",
+        "mrt_term": "High",
+        "stores_term": "High",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "mamdani_output": "Low",
+        "sugeno_c": 29.09
+      }
+    ],
+    "mamdani_centroid_num": 3247.9591,
+    "mamdani_centroid_den": 90.3634,
+    "mamdani_prediction": 35.9433,
+    "sugeno_firing_rules": [
+      {
+        "rule_id": 14,
+        "age_term": "Medium",
+        "mrt_term": "Medium",
+        "stores_term": "Medium",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.5,
+        "sugeno_c": 40.31,
+        "weighted_output": 20.155
+      },
+      {
+        "rule_id": 15,
+        "age_term": "Medium",
+        "mrt_term": "Medium",
+        "stores_term": "High",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.5,
+        "sugeno_c": 40.2,
+        "weighted_output": 20.1
+      },
+      {
+        "rule_id": 17,
+        "age_term": "Medium",
+        "mrt_term": "High",
+        "stores_term": "Medium",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "sugeno_c": 29.02,
+        "weighted_output": 4.4687
+      },
+      {
+        "rule_id": 18,
+        "age_term": "Medium",
+        "mrt_term": "High",
+        "stores_term": "High",
+        "mu_age": 0.6425,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "sugeno_c": 30.13,
+        "weighted_output": 4.6396
+      },
+      {
+        "rule_id": 23,
+        "age_term": "High",
+        "mrt_term": "Medium",
+        "stores_term": "Medium",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.3575,
+        "sugeno_c": 41.52,
+        "weighted_output": 14.8433
+      },
+      {
+        "rule_id": 24,
+        "age_term": "High",
+        "mrt_term": "Medium",
+        "stores_term": "High",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.846,
+        "mu_stores": 0.5,
+        "firing_strength": 0.3575,
+        "sugeno_c": 38.63,
+        "weighted_output": 13.8101
+      },
+      {
+        "rule_id": 26,
+        "age_term": "High",
+        "mrt_term": "High",
+        "stores_term": "Medium",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "sugeno_c": 29.6,
+        "weighted_output": 4.558
+      },
+      {
+        "rule_id": 27,
+        "age_term": "High",
+        "mrt_term": "High",
+        "stores_term": "High",
+        "mu_age": 0.3575,
+        "mu_mrt": 0.154,
+        "mu_stores": 0.5,
+        "firing_strength": 0.154,
+        "sugeno_c": 29.09,
+        "weighted_output": 4.4795
+      }
+    ],
+    "sugeno_sum_w": 2.3309,
+    "sugeno_sum_wc": 87.0542,
+    "sugeno_prediction": 37.3472
+  }
+}

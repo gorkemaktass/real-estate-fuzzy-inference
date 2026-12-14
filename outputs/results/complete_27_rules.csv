@@ -1,0 +1,28 @@
+id,age,mrt,stores,consequent_source,train_weight_sum,train_active_count,sugeno_c,mamdani_output
+1,Low,Low,Low,training weighted mean,9.61,15,48.89,High
+2,Low,Low,Medium,training weighted mean,9.94,26,50.12,High
+3,Low,Low,High,training weighted mean,38.83,64,52.53,Very High
+4,Low,Medium,Low,training weighted mean,3.55,18,36.87,Medium
+5,Low,Medium,Medium,training weighted mean,13.49,40,46.18,High
+6,Low,Medium,High,training weighted mean,16.13,45,47.03,High
+7,Low,High,Low,training weighted mean,22.37,47,29.13,Low
+8,Low,High,Medium,training weighted mean,12.68,37,29.81,Low
+9,Low,High,High,empirical neighbor fallback (low support),0.46,10,30.92,Low
+10,Medium,Low,Low,training weighted mean,5.83,12,40.17,Medium
+11,Medium,Low,Medium,training weighted mean,8.3,19,46.43,High
+12,Medium,Low,High,training weighted mean,19.5,40,45.24,High
+13,Medium,Medium,Low,training weighted mean,10.44,30,32.85,Low
+14,Medium,Medium,Medium,training weighted mean,14.23,44,40.31,Medium
+15,Medium,Medium,High,training weighted mean,11.44,38,40.2,Medium
+16,Medium,High,Low,training weighted mean,31.89,68,23.46,Very Low
+17,Medium,High,Medium,training weighted mean,17.56,50,29.02,Low
+18,Medium,High,High,empirical neighbor fallback (low support),0.22,8,30.13,Low
+19,High,Low,Low,training weighted mean,1.33,4,42.89,Medium
+20,High,Low,Medium,training weighted mean,2.03,12,35.05,Medium
+21,High,Low,High,training weighted mean,28.64,54,44.29,High
+22,High,Medium,Low,training weighted mean,10.11,32,32.33,Low
+23,High,Medium,Medium,training weighted mean,11.59,32,41.52,Medium
+24,High,Medium,High,training weighted mean,14.77,37,38.63,Medium
+25,High,High,Low,training weighted mean,26.07,62,22.75,Very Low
+26,High,High,Medium,training weighted mean,9.74,40,29.6,Low
+27,High,High,High,training weighted mean,0.78,7,29.09,Low
